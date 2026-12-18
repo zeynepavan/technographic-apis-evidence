@@ -1,0 +1,3 @@
+# dig +short TXT linear.app  (run 2026-12-18)
+
+# spf.mtasv.net = Postmark, amazonses.com = Amazon SES

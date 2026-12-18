@@ -1,0 +1,39 @@
+{
+ "_call": {
+  "date": "2026-12-18",
+  "request": "enrich company, domain=linear.app, expand=technologies",
+  "cost_credits": 2
+ },
+ "id": "01925505-7129-7c46-a340-a646d58c729c",
+ "name": "Linear",
+ "legalName": "Linear Orbit, Inc",
+ "domain": "linear.app",
+ "website": "https://linear.app",
+ "description": "Linear provides a cloud-based product development system for modern product teams. Its capabilities cover customer feedback intake, issue tracking, product planning, roadmaps, project monitoring, code review, and AI-assisted workflows. The service supports startups, enterprises, and product teams globally.",
+ "type": "private",
+ "foundedYear": 2019,
+ "employees": "51-200",
+ "reportedEmployees": "51-200",
+ "revenue": "1m-10m",
+ "industry": "Software",
+ "reportedIndustry": "Software Development",
+ "industries": ["Software", "Media & Internet/Data Collection & Internet Portals", "Business Services/Custom Software & IT Services"],
+ "categories": ["b2b", "saas"],
+ "location": {
+  "country": {"code": "US", "name": "United States"},
+  "state": {"id": 4845, "name": "California", "code": "CA"},
+  "city": {"id": 131186, "name": "San Francisco"},
+  "address": "2261 Market St Ste 10632, San Francisco, California, US",
+  "postalCode": "94103"
+ },
+ "socials": {
+  "linkedinUrl": "https://www.linkedin.com/company/linearapp",
+  "twitterUrl": "https://x.com/linear",
+  "crunchbaseUrl": "https://www.crunchbase.com/organization/linear-app",
+  "youtubeUrl": "https://youtube.com/@linear",
+  "githubUrl": "https://github.com/linear",
+  "g2Url": "https://www.g2.com/products/linear/reviews"
+ },
+ "updatedAt": "2026-12-11T23:07:21.296721Z",
+ "technologies": ["Cloudflare DNS", "Postmark", "Gmail", "Google Apps", "CloudFlare Hosting", "CloudFlare", "Cloudflare-Cdn", "Google-Analytics", "Google-Cloud", "Google-Tag-Manager", "Google-Workspace", "Next-Js", "Node-Js", "React", "Slack", "Notion", "OpenAI", "Sanity", "Sentry", "Stripe", "Algolia", "HubSpot", "DocuSign", "Amazon SES", "Google Cloud CDN", "Apple iCloud Mail", "styled-components", "Amazon Web Services"]
+}
